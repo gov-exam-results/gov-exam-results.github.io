@@ -1,0 +1,414 @@
+<!-- AAYUSH KUMAR — ONLINE CYBER CAFE, MUZAFFARPUR -->
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0" name="viewport"/>
+<meta content="#075b9f" name="theme-color"/>
+<title>Latest Results – ONLINE CYBER CAFE, MUZAFFARPUR</title>
+<style>
+*{box-sizing:border-box}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:#eef4fa;
+  color:#171717;
+  font-family:Arial,Helvetica,sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+
+.hero{
+  padding:34px 16px 30px;
+  text-align:center;
+  color:#fff;
+  background:linear-gradient(135deg,#075b9f,#123b5d);
+}
+
+.hero h1{
+  margin:0 auto;
+  width:100%;
+  max-width:100%;
+  font-size:clamp(12px, 4.6vw, 24px);
+  line-height:1.2;
+  font-weight:700;
+  white-space:nowrap;
+  letter-spacing:-.5px;
+  overflow-wrap:normal;
+}
+
+.hero .session{
+  margin-top:15px;
+  font-size:21px;
+  font-weight:600;
+}
+
+.hero .university{
+  margin-top:10px;
+  font-size:23px;
+  line-height:1.35;
+  font-weight:600;
+}
+
+.container{
+  width:min(650px,calc(100% - 22px));
+  margin:24px auto 30px;
+}
+
+.card{
+  background:#fff;
+  border-radius:18px;
+  padding:22px 18px 24px;
+  margin-bottom:20px;
+  box-shadow:0 5px 20px rgba(30,70,100,.10);
+}
+
+.card h2{
+  color:#075b9f;
+  font-size:24px;
+  margin:0 0 17px;
+  padding-bottom:12px;
+  border-bottom:2px solid #e5edf3;
+}
+
+label{
+  display:block;
+  font-size:17px;
+  font-weight:700;
+  margin-bottom:9px;
+}
+
+select{
+  width:100%;
+  padding:13px 14px;
+  border:1.5px solid #555;
+  border-radius:11px;
+  background:#fff;
+  color:#111;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:16px;
+  outline:none;
+}
+
+select:focus{
+  border-color:#075b9f;
+  box-shadow:0 0 0 2px rgba(7,91,159,.12);
+}
+
+.result{
+  margin-top:18px;
+}
+
+.placeholder{
+  padding:13px;
+  border-radius:10px;
+  background:#f3f5f7;
+  color:#666;
+  text-align:center;
+  font-size:15px;
+  line-height:1.45;
+}
+
+.note{
+  background:#fff;
+  border-radius:18px;
+  padding:20px 18px;
+  margin-bottom:20px;
+  font-size:15px;
+  line-height:1.55;
+  box-shadow:0 5px 20px rgba(30,70,100,.08);
+}
+
+.note-title{
+  color:#075b9f;
+  font-size:21px;
+  font-weight:700;
+  margin-bottom:9px;
+}
+
+.warning{
+  margin-top:14px;
+  padding-top:14px;
+  border-top:1px solid #e3e3e3;
+  font-weight:600;
+}
+
+.footer{
+  background:#fff;
+  border-top:1px solid #dfe6eb;
+  text-align:center;
+  padding:25px 12px 32px;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:15px;
+  line-height:1.5;
+}
+
+
+/* Full-size logo viewer */
+.logo-box{
+  width:150px;
+  min-height:110px;
+  padding:8px;
+  margin:0 auto 12px;
+  border:1px solid #d9e1e7;
+  border-radius:12px;
+  background:#f8fafb;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:zoom-in;
+  overflow:hidden;
+}
+
+.logo-box img{
+  width:100%;
+  height:100px;
+  object-fit:contain;
+  display:block;
+}
+
+.logo-hint{
+  margin:-4px 0 10px;
+  color:#666;
+  font-size:12px;
+}
+
+.logo-modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  background:rgba(0,0,0,.88);
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.logo-modal.show{
+  display:flex;
+}
+
+.logo-modal img{
+  max-width:96vw;
+  max-height:88vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  border-radius:8px;
+  background:#fff;
+}
+
+.logo-close{
+  position:absolute;
+  top:12px;
+  right:16px;
+  width:42px;
+  height:42px;
+  border:0;
+  border-radius:50%;
+  background:#fff;
+  color:#111;
+  font-size:28px;
+  line-height:42px;
+  cursor:pointer;
+}
+
+.footer-note{
+  max-width:620px;
+  margin:0 auto 14px;
+  font-size:13px;
+  line-height:1.5;
+  color:#555;
+}
+
+.footer-logo{
+  width:115px;
+  height:82px;
+  object-fit:contain;
+  display:block;
+  margin:0 auto 10px;
+}
+
+.footer .developer{
+  font-weight:700;
+  font-size:16px;
+}
+
+.footer .cafe{
+  margin-top:2px;
+  white-space:nowrap;
+  font-size:15px;
+}
+
+
+.mobile-whatsapp{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  color:inherit;
+  text-decoration:none;
+  font-size:15px;
+}
+
+.mobile-whatsapp:active{
+  opacity:.75;
+}
+
+.wa-icon{
+  width:19px;
+  height:19px;
+  flex:0 0 19px;
+}
+
+.footer .mobile{
+  margin-top:2px;
+  font-size:15px;
+}
+
+.whatsapp{
+  display:inline-block;
+  margin-top:13px;
+  padding:10px 17px;
+  border-radius:9px;
+  background:#128c7e;
+  color:#fff;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:700;
+}
+
+.whatsapp:active{
+  transform:scale(.98);
+}
+
+
+/* India Post GDS result announcement */
+#gdsPost{display:block}
+.footer-note{display:none !important}
+.gds-heading-card h2{color:#b5121b;text-align:center;font-size:25px;line-height:1.45;border-bottom:0;padding:0;margin:0}
+.gds-result-card h2,.gds-link-card h2{color:#075b9f;font-weight:800}
+.gds-result-image{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #d8d8d8;border-radius:8px}
+.gds-result-link{display:block;padding:14px 16px;background:#075b9f;color:#fff;text-decoration:none;text-align:center;font-weight:800;font-size:17px;line-height:1.4;border-radius:10px;overflow-wrap:anywhere}
+.gds-result-link:active{opacity:.82}
+.other-result-text-link{display:block;padding:10px 0;color:#075b9f;text-decoration:none;text-align:left;font-weight:700;font-size:17px;line-height:1.5;border-bottom:1px solid #e3e9ed;overflow-wrap:anywhere}.other-result-text-link:last-child{border-bottom:0}.other-result-text-link:active{opacity:.75}
+@media(max-width:480px){
+ .hero{padding:25px 12px}
+ .hero h1{font-size:clamp(10px, 4vw, 18px); letter-spacing:-.7px; max-width:100%;}
+ .gds-heading-card h2{font-size:22px}
+ .gds-result-card,.gds-link-card{padding:18px 13px}
+ .gds-result-card h2,.gds-link-card h2{font-size:21px}
+}
+
+/* Services button and dedicated services page */
+.services-nav-wrap{background:linear-gradient(135deg,#075b9f,#123b5d);text-align:center;padding:0 12px 18px;margin-top:-1px}
+.services-nav{display:inline-block;text-decoration:none;background:linear-gradient(135deg,#ffe08a,#ffbf47);color:#17324a;font-weight:800;font-size:14px;padding:10px 20px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.55)}
+.services-nav:active{transform:scale(.98)}
+/* Gentle glowing pulse to draw attention to the Services button */
+.services-nav{animation:servicesGlow 1.8s ease-in-out infinite}
+@keyframes servicesGlow{
+  0%,100%{box-shadow:0 4px 12px rgba(0,0,0,.18),0 0 0 0 rgba(255,211,93,.35)}
+  50%{box-shadow:0 4px 14px rgba(0,0,0,.22),0 0 0 6px rgba(255,211,93,.28),0 0 18px rgba(255,211,93,.55)}
+}
+@media(prefers-reduced-motion:reduce){.services-nav{animation:none}}
+.student-whatsapp-update{margin:12px 0 18px;text-align:center;padding:0 10px;line-height:1.55}
+.student-whatsapp-update a{ text-decoration:none }
+.student-whatsapp-description{display:block;color:#176b3a;font-size:13px;font-weight:700;margin:0 auto 7px;max-width:620px}
+.student-whatsapp-direct-label{font-size:12px;color:#555;margin:3px 0}
+.student-whatsapp-url{display:block;color:#0874bd;font-size:11px;overflow-wrap:anywhere;text-decoration:underline!important;margin:0 auto 8px;max-width:620px}
+.student-whatsapp-button{display:inline-block;color:#fff!important;background:#168b45;border:1px solid #11743a;border-radius:7px;padding:7px 17px;font-size:13px;font-weight:700;box-shadow:0 2px 7px rgba(0,0,0,.12)}
+.student-whatsapp-update a:active{opacity:.8}
+
+
+/* Telegram cards on both sides of the logo */
+.logo-social-row{width:min(620px,calc(100% - 24px));margin:0 auto 12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);align-items:center;gap:8px}
+.logo-social-row .logo-box{width:100%;min-width:0;box-sizing:border-box;margin:0;height:150px;min-height:110px;padding:8px}
+.telegram-card{min-width:0;min-height:110px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none;border:1px solid #b8dcf7;border-radius:12px;padding:10px 6px;background:linear-gradient(135deg,#eef7ff,#fff);color:#075b9f;font-size:13px;line-height:1.45;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.telegram-card.channel{background:linear-gradient(135deg,#effcf3,#fff);border-color:#b9e8c6;color:#176b3a}
+.telegram-card svg{width:27px;height:27px;flex:0 0 auto}
+.telegram-card:active{transform:scale(.98)}
+@media(max-width:420px){.logo-social-row{gap:5px;width:calc(100% - 16px)}.logo-social-row .logo-box{height:120px;padding:5px}.logo-social-row .logo-box img{height:100px}.telegram-card{min-height:100px;padding:7px 4px;font-size:11px;gap:5px}.telegram-card svg{width:23px;height:23px}}
+
+/* Permanent shop information lines above logo */
+.shop-info-lines{width:min(620px,calc(100% - 24px));margin:0 auto 18px;display:grid;gap:10px;padding:0 2px}
+.shop-info-line{display:flex;align-items:center;gap:10px;text-align:left;padding:12px 14px;border-radius:12px;text-decoration:none;font-size:14px;line-height:1.5;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08);border:1px solid transparent}
+.shop-info-line .shop-info-icon{font-size:21px;flex:0 0 auto}
+.shop-info-line.group-line{color:#075b9f;background:linear-gradient(135deg,#eef7ff,#fff);border-color:#b8dcf7}
+.shop-info-line.message-line{color:#176b3a;background:linear-gradient(135deg,#effcf3,#fff);border-color:#b9e8c6}
+.shop-info-line:active{transform:scale(.99)}
+</style>
+
+<style>
+.pdf-wa-button{
+  display:inline-block;
+  background:#25D366;
+  color:#ffffff !important;
+  text-decoration:none;
+  font-weight:bold;
+  padding:11px 20px;
+  border-radius:8px;
+  margin-top:10px;
+  border:1px solid #1da851;
+  font-size:14px;
+}
+</style>
+
+
+<style id="source-protection-style">
+html, body {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+}
+img {
+  -webkit-user-drag: none !important;
+  user-drag: none !important;
+}
+
+/* Scrolling latest-results shortcut */
+.latest-results-wrap{background:linear-gradient(135deg,#075b9f,#123b5d);padding:9px 8px;margin-top:-1px;overflow:hidden}
+.latest-results-marquee{display:block;color:#075b9f;background:#fff4cf;border:1px solid #ffd36d;border-radius:8px;padding:7px 0;font-size:15px;font-weight:800;line-height:1.45}
+.latest-results-link{color:#075b9f;text-decoration:none;font-weight:800}
+.latest-results-link:active{opacity:.8}
+.refer-announcement{background:linear-gradient(135deg,#075b9f,#123b5d);padding:2px 8px 10px;text-align:center;overflow:hidden}
+.refer-announcement-heading{color:#fff;font-size:17px;font-weight:800;line-height:1.4;padding:3px 0 6px;text-shadow:0 1px 2px #002b50}
+.refer-announcement-marquee{display:block;background:#fff;border:2px solid #ffd43b;border-radius:8px;padding:7px 0;font-size:14px;font-weight:800;line-height:1.45}
+.refer-announcement-marquee a{color:#b51d16;text-decoration:none}
+.refer-announcement-marquee a:active{opacity:.75}
+</style>
+
+
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MDTY3LMQ8S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MDTY3LMQ8S');
+</script>
+</head><body>
+<header class="hero">
+<h1>ONLINE CYBER CAFE, MUZAFFARPUR</h1>
+</header>
+<div class="services-nav-wrap"><a class="services-nav" href="services.html">हमारी सुविधाएँ　↗</a></div>
+<main class="container cyber-post" id="latestResult">
+<section class="card gds-heading-card"><h2>🔥 BRABU Vocational Results Out</h2></section>
+<section class="card gds-result-card"><h2>BRABU Vocational Results</h2>
+<p style="font-size:16px;line-height:1.6;margin:0 0 16px;text-align:center;">BRABU के निम्नलिखित सभी परीक्षाओं का रिजल्ट जारी कर दिया गया है:</p>
+<p style="font-size:16px;line-height:1.7;margin:0 0 16px;">
+1. BBA 6th Semester 2023-26<br>
+2. MBA 4th Semester 2024-26<br>
+3. MBA 2nd Semester 2025-27<br>
+4. BBA 4th Semester 2024-27<br>
+5. BBA 2nd Semester 2025-28<br>
+6. PGDYS 2nd Semester 2025-26
+</p>
+<a class="gds-result-link" href="https://result.braburesults.com/result-view" target="_blank" rel="noopener noreferrer">ऊपरलिखित सभी Vocational Result देखें ↗</a>
+</section>
+<p style="text-align:center;margin:8px 0 24px;line-height:1.6;"><a href="index.html" style="color:#075b9f;font-weight:700;text-decoration:underline;">नए आए हुए Result देखने के लिए यहां click करें।</a></p>
+</main>
+</body>
+</html>
