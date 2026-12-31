@@ -378,6 +378,55 @@ img {
 .refer-announcement-marquee{display:block;background:#fff;border:2px solid #ffd43b;border-radius:8px;padding:7px 0;font-size:14px;font-weight:800;line-height:1.45}
 .refer-announcement-marquee a{color:#b51d16;text-decoration:none}
 .refer-announcement-marquee a:active{opacity:.75}
+
+/* New Year 2027 greeting */
+.new-year-greeting{
+  width:min(560px,100%);
+  margin:18px auto 0;
+  padding:13px 12px 12px;
+  border:1.5px solid rgba(255,220,125,.95);
+  border-radius:16px;
+  background:linear-gradient(135deg,#fff8dc 0%,#ffe7a3 48%,#fff3c4 100%);
+  color:#173b59;
+  box-shadow:0 5px 16px rgba(0,0,0,.20), inset 0 1px 0 rgba(255,255,255,.9);
+  text-align:center;
+  overflow:hidden;
+}
+.new-year-sparkle{
+  color:#a65b00;
+  font-size:14px;
+  line-height:1.25;
+  letter-spacing:5px;
+  font-weight:800;
+}
+.new-year-english{
+  margin:5px 0 4px;
+  font-size:clamp(17px,4.5vw,25px);
+  line-height:1.25;
+  font-weight:900;
+  letter-spacing:.4px;
+  text-shadow:0 1px 0 #fff;
+}
+.new-year-english span{
+  color:#b51d16;
+  font-size:1.16em;
+  white-space:nowrap;
+}
+.new-year-hindi{
+  margin-top:5px;
+  color:#8d241c;
+  font-size:clamp(15px,3.9vw,20px);
+  line-height:1.45;
+  font-weight:900;
+}
+.new-year-wish-line{
+  margin-top:5px;
+  color:#34495e;
+  font-size:clamp(11px,3vw,14px);
+  line-height:1.4;
+  font-weight:600;
+}
+
 </style>
 
 
@@ -389,10 +438,34 @@ img {
   gtag('js', new Date());
   gtag('config', 'G-MDTY3LMQ8S');
 </script>
+
+<style id="new-year-2027-greeting-celebration-style">
+/* Lightweight confetti celebration, clipped to the existing greeting card. */
+.new-year-greeting{position:relative;isolation:isolate;overflow:hidden}
+#ny2027-confetti{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+#ny2027-confetti .ny-piece{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);border-radius:1px;background:var(--c);opacity:0;transform:translate3d(0,0,0) rotate(0deg);animation:ny2027-confetti-fall var(--dur) cubic-bezier(.18,.62,.36,1) var(--delay) both;will-change:transform,opacity}
+.new-year-greeting > :not(#ny2027-confetti){position:relative;z-index:1}
+@keyframes ny2027-confetti-fall{
+  0%{opacity:0;transform:translate3d(0,8px,0) rotate(0deg) scale(.65)}
+  12%{opacity:1}
+  38%{opacity:1;transform:translate3d(var(--dx),-25px,0) rotate(190deg) scale(1)}
+  100%{opacity:0;transform:translate3d(calc(var(--dx) * 1.65),var(--drop),0) rotate(var(--spin)) scale(.82)}
+}
+@media(prefers-reduced-motion:reduce){
+  #ny2027-confetti{display:none!important}
+}
+</style>
 </head>
 <body>
 <header class="hero">
 <h1>ONLINE CYBER CAFE, MUZAFFARPUR</h1>
+<div class="new-year-greeting" role="note" aria-label="New Year 2027 greetings">
+  <div class="new-year-sparkle">✦ ✨ ✦</div>
+  <div class="new-year-english">HAPPY NEW YEAR <span>2027</span>!</div>
+  <div class="new-year-hindi">नववर्ष 2027 की हार्दिक शुभकामनाएँ</div>
+  <div class="new-year-wish-line">नया साल आपके लिए खुशियाँ और सफलता लेकर आए।</div>
+  <div class="new-year-sparkle">✦ 🎉 ✦</div>
+</div>
 </header>
 <div class="services-nav-wrap"><a class="services-nav" href="services.html">हमारी सुविधाएँ　↗</a></div>
 <div class="latest-results-wrap"><marquee class="latest-results-marquee" behavior="scroll" direction="left" scrollamount="4" onmouseover="this.stop();" onmouseout="this.start();"><a class="latest-results-link" href="index.html" aria-label="नए आए हुए Result देखने के लिए मुख्य पेज खोलें">🆕 नए आए हुए Result देखने के लिए यहां क्लिक करें ↗</a></marquee></div>
@@ -478,7 +551,7 @@ img {
 </a>
 </div>
 <a class="whatsapp" href="https://chat.whatsapp.com/LnM8b7erMxPD92qa0bguSi?s=cl&p=a&mlu=4&ilr=4" rel="noopener" target="_blank" class="pdf-wa-button" target="_blank">Join our WhatsApp Group ↗</a>
-<div style="width:100%;border-top:1px solid #b8b8b8;margin-top:12px;padding-top:10px;text-align:center;box-sizing:border-box;">All Rights Reserved ® 2026</div>
+<div style="width:100%;border-top:1px solid #b8b8b8;margin-top:12px;padding-top:10px;text-align:center;box-sizing:border-box;">All Rights Reserved ® 2027</div>
 </footer>
 
 
@@ -619,20 +692,21 @@ img {
   var hideBtn = document.getElementById('hideResultsBtn');
   if (!list || !moreBtn || !hideBtn) return;
   var links = Array.prototype.slice.call(list.querySelectorAll('.other-result-text-link'));
-  var visibleCount = 7;
+  var initialCount = 5;
+  var visibleCount = initialCount;
   function render() {
     links.forEach(function (link, index) {
       link.style.display = index < visibleCount ? 'block' : 'none';
     });
     moreBtn.style.display = visibleCount < links.length ? 'inline-block' : 'none';
-    hideBtn.style.display = visibleCount > 7 ? 'inline-block' : 'none';
+    hideBtn.style.display = visibleCount > initialCount ? 'inline-block' : 'none';
   }
   moreBtn.addEventListener('click', function () {
     visibleCount = Math.min(visibleCount + 5, links.length);
     render();
   });
   hideBtn.addEventListener('click', function () {
-    visibleCount = 7;
+    visibleCount = initialCount;
     render();
     document.getElementById('otherResults').scrollIntoView({behavior:'smooth', block:'start'});
   });
@@ -640,5 +714,55 @@ img {
 })();
 </script>
 
+
+
+
+
+
+<script id="new-year-2027-greeting-celebration">
+(function(){
+  function startNewYearConfetti(){
+    var greeting=document.querySelector('.new-year-greeting');
+    if(!greeting || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var old=document.getElementById('ny2027-confetti');
+    if(old) old.remove();
+
+    var layer=document.createElement('div');
+    layer.id='ny2027-confetti';
+    layer.setAttribute('aria-hidden','true');
+    var colors=['#f5c542','#ff4f87','#36b8e8','#52c878','#a875e8','#ff884d','#f7e9a0'];
+    var count=30;
+    for(var i=0;i<count;i++){
+      var piece=document.createElement('i');
+      piece.className='ny-piece';
+      var angle=(Math.PI*2*i/count)+(Math.random()-.5)*.42;
+      var spread=24+Math.random()*43;
+      var dx=Math.round(Math.cos(angle)*spread);
+      var drop=58+Math.random()*105;
+      var width=3+Math.random()*4;
+      var height=5+Math.random()*7;
+      piece.style.cssText=
+        '--x:'+(43+Math.random()*14)+'%;'+
+        '--y:'+(43+Math.random()*13)+'%;'+
+        '--w:'+width+'px;--h:'+height+'px;'+
+        '--c:'+colors[Math.floor(Math.random()*colors.length)]+';'+
+        '--dx:'+dx+'px;--drop:'+drop+'px;'+
+        '--spin:'+((Math.random()>.5?1:-1)*(280+Math.random()*520))+'deg;'+
+        '--delay:'+(Math.random()*.22)+'s;'+
+        '--dur:'+(3.7+Math.random()*.65)+'s';
+      layer.appendChild(piece);
+    }
+    greeting.insertBefore(layer,greeting.firstChild);
+    window.setTimeout(function(){
+      if(layer.parentNode) layer.parentNode.removeChild(layer);
+    },4700);
+  }
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded',startNewYearConfetti,{once:true});
+  }else{
+    startNewYearConfetti();
+  }
+})();
+</script>
 </body>
 </html>
